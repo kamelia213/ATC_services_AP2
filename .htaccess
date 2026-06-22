@@ -1,0 +1,7 @@
+Options -Indexes
+
+RedirectMatch 404 /\.
+
+<FilesMatch "logs_tests\.txt$">
+  Require all denied
+</FilesMatch>
